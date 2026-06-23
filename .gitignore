@@ -1,0 +1,24 @@
+# Python Sanal Ortamları
+venv/
+venv310/
+env/
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YOLOv8 ve Eğitim Verileri
+runs/
+*.pt
+datasets/
+*.zip
+
+# Loglar
+*.log
+
+# IDE ve İşletim Sistemi Dosyaları
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

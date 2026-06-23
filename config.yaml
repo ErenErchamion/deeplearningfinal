@@ -1,0 +1,19 @@
+training:
+  model: "yolov8n.pt"
+  data: "brain-tumor.yaml"
+  epochs: 50
+  imgsz: 640
+  batch_size: 16
+  device: "0"
+
+augmentation:
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.2
+  degrees: 15.0
+  translate: 0.1
+  scale: 0.1
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 0.0
+  mixup: 0.0
