@@ -13,14 +13,14 @@ def main():
             
     model_name = "yolov8n.pt"
     data_yaml = "brain-tumor.yaml"
-    epochs = 200
+    epochs = 150
     patience = 30
     imgsz = 640
     batch_size = 16
     device = "0"
     
     print("\n" + "="*50)
-    print("EXPERIMENT 1: DEFAULT YOLOV8 AUGMENTATION")
+    print("EXPERIMENT 1: DEFAULT SETTINGS")
     print("="*50)
     
     model_default = YOLO(model_name)
